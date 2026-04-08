@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Prison Punch</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+  <meta name="generator" content="Scirra Construct">
+  <meta name="author" content="Akhmed Turabov">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="file.css">
+</head>
+<body>
+
+  <!-- PokiSDK Mock -->
+  <script>
+    window.PokiSDK = {
+      init: () => Promise.resolve(),
+      gameLoadingStart: () => {},
+      gameLoadingFinished: () => {},
+      gameLoadingProgress: () => {},
+      gameplayStart: () => {},
+      gameplayStop: () => {},
+      commercialBreak: () => Promise.resolve(),
+      rewardedBreak: () => Promise.resolve(true),
+      shareableURL: () => Promise.resolve(''),
+      getURLParam: () => '',
+      isAdBlocked: () => false,
+      captureError: () => {},
+      setDebug: () => {},
+    };
+  </script>
+
+  <noscript>
+    <div id="notSupportedWrap">
+      <h2 id="notSupportedTitle">This content requires JavaScript</h2>
+      <p class="notSupportedMessage">JavaScript appears to be disabled.</p>
+    </div>
+  </noscript>
+
+  <script src="scripts/modernjscheck.js"></script>
+  <script src="scripts/supportcheck.js"></script>
+  <script src="scripts/offlineclient.js" type="module"></script>
+  <script src="scripts/main.js" type="module"></script>
+
+</body>
+</html>
